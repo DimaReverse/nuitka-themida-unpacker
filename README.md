@@ -51,6 +51,11 @@ No single existing tool handles both layers. This repo documents and automates t
 - **Stage 2 and Stage 3 are static** (safe to run anywhere).
 - **Responsible use**: only analyze software you own or have authorization to test.
 
+## After unpacking — what next
+
+- **Plain Nuitka onefile without Themida?** You don't need this pipeline at all — extract statically, with zero execution, using [tocorator](https://github.com/DimaReverse/tocorator) or [extremecoders-re/nuitka-extractor](https://github.com/extremecoders-re/nuitka-extractor).
+- **Full Python source recovery** from the extracted files: use [HEXPYRION](https://github.com/DimaReverse/hexpyrion) — the new-generation Nuitka decompiler, with markedly better performance (speed) and accuracy, maximum universality and excellent scalability (`--ndx --dev-only <binary> -o OUT`).
+
 ---
 
 ## Requirements
